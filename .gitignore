@@ -1,0 +1,6 @@
+.dart_tool/
+build/
+.packages
+.flutter-plugins*
+android/app/src/main/jniLibs/*/libeasytier_ffi.so
+ios/Frameworks/EasyTier.framework
